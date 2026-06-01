@@ -1,0 +1,29 @@
+# GitHub Desktop saves these
+.DS_Store
+
+# Obsidian
+.obsidian/
+!.obsidian/workspace
+!.obsidian/templates
+
+# Plugins (uncomment if you use community plugins)
+# .obsidian/plugins/
+# .obsidian/community-plugins.json
+# .obsidian/community-plugins.json.bak
+
+# Daily notes backup
+.obsidian/daily-notes.json
+
+# Attachments - Uncomment if you want to sync attachments
+# attachments/
+
+# Cache files
+.cache/
+.trash/
+
+# GitHub Desktop
+.gitattributes
+
+# OS files
+Thumbs.db
+desktop.ini
